@@ -1,0 +1,452 @@
+[
+  {
+    "name": "Axiom",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/axiom-mens-dive-bcd-707021"
+  },
+  {
+    "name": "Axiom i3+",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator with i3+ controls.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/axiom-i3-mens-dive-bcd-707025"
+  },
+  {
+    "name": "Aquaflex 3mm",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "3 mm dive wetsuit.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/aquaflex-mens-dive-wetsuit-3mm-702037"
+  },
+  {
+    "name": "Aquaflex 5mm",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "5 mm dive wetsuit.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/aquaflex-mens-dive-wetsuit-5mm-702036"
+  },
+  {
+    "name": "Phazer",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Dive fins.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/phazer-dive-fins-700008"
+  },
+  {
+    "name": "Storm",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Dive fins.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/storm-dive-fins-700010"
+  },
+  {
+    "name": "Linea",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/linea-dive-mask-701024"
+  },
+  {
+    "name": "Look",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/look-dive-mask-701025"
+  },
+  {
+    "name": "Helix",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Dive regulator.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/helix-dive-regulator-706014"
+  },
+  {
+    "name": "Helix Compact",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Compact dive regulator.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/helix-compact-dive-regulator-706017"
+  },
+  {
+    "name": "Air Dry",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Dry snorkel.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/air-dry-dive-snorkel-701511"
+  },
+  {
+    "name": "Curl",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Snorkel.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/curl-snorkeling-snorkel-731509"
+  },
+  {
+    "name": "Aquaride",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=80"
+  },
+  {
+    "name": "Aquawing Max",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=74"
+  },
+  {
+    "name": "Comfort 5mm",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "5 mm wetsuit.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=116"
+  },
+  {
+    "name": "Comfort 7mm",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "7 mm wetsuit.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=115"
+  },
+  {
+    "name": "Free Frog",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Dive fins.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=164"
+  },
+  {
+    "name": "Frog Plus",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Dive fins.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=162"
+  },
+  {
+    "name": "A1",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=197"
+  },
+  {
+    "name": "Action",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=210"
+  },
+  {
+    "name": "AC2 / Compact",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Dive regulator system.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=60"
+  },
+  {
+    "name": "AC2 / XS2",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Dive regulator system.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=62"
+  },
+  {
+    "name": "Alpha Ultra Dry",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Dry snorkel.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=228"
+  },
+  {
+    "name": "Itaca Ultra Dry",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Dry snorkel.",
+    "brand": "Cressi",
+    "manufacturer": "Cressi",
+    "additional": "https://gigaplus.makeshop.jp/cressijapan/Catalog/2026_Scuba&Spearfishing.pdf#page=227"
+  },
+  {
+    "name": "Bolt SLS",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/bolt-sls-5"
+  },
+  {
+    "name": "Dragon SLS",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/dragon-sls-5"
+  },
+  {
+    "name": "Genius",
+    "product_serial": "",
+    "product_type": "Dive Computer",
+    "description": "Dive computer.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_US/product/genius-2"
+  },
+  {
+    "name": "2nd Skin Shorty",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "Shorty wetsuit.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/2nd-skin-shorty-412371"
+  },
+  {
+    "name": "Dual 5mm",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "5 mm wetsuit.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/dual-5mm-412443"
+  },
+  {
+    "name": "Avanti HC Pro",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Full-foot fins.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/avanti-hc-pro-410347"
+  },
+  {
+    "name": "Avanti Pure-X",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Dive fins.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/avanti-pure-x-410031"
+  },
+  {
+    "name": "Chroma Up",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/chroma-up-411066"
+  },
+  {
+    "name": "Comet",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/comet-411059"
+  },
+  {
+    "name": "Horizon",
+    "product_serial": "",
+    "product_type": "Rebreather",
+    "description": "Semi-closed rebreather.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_US/product/horizon-16"
+  },
+  {
+    "name": "25XR CR",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Dive regulator.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://cdn-mdb.head.com/PDM/download/390640-ho4gkmyw4qo0gw44"
+  },
+  {
+    "name": "25XR DR",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Dive regulator.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://cdn-mdb.head.com/PDM/download/390640-ho4gkmyw4qo0gw44"
+  },
+  {
+    "name": "Ergo Dry",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Dry snorkel.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/ergo-dry-10"
+  },
+  {
+    "name": "Ergo Flex",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Snorkel.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/ergo-flex-4"
+  },
+  {
+    "name": "Glide",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/us/shop/bcds/glide-bcd"
+  },
+  {
+    "name": "Hydros Pro 2",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/us/shop/bcds/hydros-pro-2-bcd"
+  },
+  {
+    "name": "Everflex Steamer 3/2mm",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "3/2 mm wetsuit.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/us/shop/dive-wear/wetsuits/everflex-steamer-3-2mm-women"
+  },
+  {
+    "name": "Everflex Steamer 5/4mm",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "5/4 mm wetsuit.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/dive-wear/wetsuits/everflex-steamer-5-4mm-women-0"
+  },
+  {
+    "name": "GO Travel",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Travel dive fins.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/us/shop/fins/go-travel-fin"
+  },
+  {
+    "name": "Rubber Fin",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Rubber dive fins.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/us/shop/fins/rubber-fin"
+  },
+  {
+    "name": "Crystal Vu",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/masks/crystal-vu-mask"
+  },
+  {
+    "name": "Crystal Vu Plus",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask with purge.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/us/shop/masks/crystal-vu-plus-dive-mask-w-purge"
+  },
+  {
+    "name": "MK11 EVO/C370",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Dive regulator system.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/regulators/systems/mk11-evo-c370-r105-octo-dive-regulator-package-white"
+  },
+  {
+    "name": "MK17 EVO 2/C370",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Dive regulator system.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/eu/en-gb/shop/regulators/systems/mk17-evo-2-c370-dive-regulator-system-black-graphite"
+  },
+  {
+    "name": "Escape",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Semi-dry snorkel.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/us/shop/masks/escape-semi-dry-snorkel"
+  },
+  {
+    "name": "Spectra",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Snorkel.",
+    "brand": "Scubapro",
+    "manufacturer": "Scubapro",
+    "additional": "https://scubapro.johnsonoutdoors.com/us/shop/snorkels/spectra-snorkel"
+  }
+]

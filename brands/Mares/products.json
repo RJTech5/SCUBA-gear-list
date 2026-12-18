@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Bolt SLS",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/bolt-sls-5"
+  },
+  {
+    "name": "Dragon SLS",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/dragon-sls-5"
+  },
+  {
+    "name": "Genius",
+    "product_serial": "",
+    "product_type": "Dive Computer",
+    "description": "Dive computer.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_US/product/genius-2"
+  },
+  {
+    "name": "2nd Skin Shorty",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "Shorty wetsuit.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/2nd-skin-shorty-412371"
+  },
+  {
+    "name": "Dual 5mm",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "5 mm wetsuit.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/dual-5mm-412443"
+  },
+  {
+    "name": "Avanti HC Pro",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Full-foot fins.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/avanti-hc-pro-410347"
+  },
+  {
+    "name": "Avanti Pure-X",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Dive fins.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/avanti-pure-x-410031"
+  },
+  {
+    "name": "Chroma Up",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/chroma-up-411066"
+  },
+  {
+    "name": "Comet",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/comet-411059"
+  },
+  {
+    "name": "Horizon",
+    "product_serial": "",
+    "product_type": "Rebreather",
+    "description": "Semi-closed rebreather.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_US/product/horizon-16"
+  },
+  {
+    "name": "25XR CR",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Dive regulator.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://cdn-mdb.head.com/PDM/download/390640-ho4gkmyw4qo0gw44"
+  },
+  {
+    "name": "25XR DR",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Dive regulator.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://cdn-mdb.head.com/PDM/download/390640-ho4gkmyw4qo0gw44"
+  },
+  {
+    "name": "Ergo Dry",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Dry snorkel.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/ergo-dry-10"
+  },
+  {
+    "name": "Ergo Flex",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Snorkel.",
+    "brand": "Mares",
+    "manufacturer": "Mares",
+    "additional": "https://www.mares.com/en_GB/product/ergo-flex-4"
+  }
+]

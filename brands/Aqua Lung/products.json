@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Axiom",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/axiom-mens-dive-bcd-707021"
+  },
+  {
+    "name": "Axiom i3+",
+    "product_serial": "",
+    "product_type": "BCD",
+    "description": "Buoyancy compensator with i3+ controls.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/axiom-i3-mens-dive-bcd-707025"
+  },
+  {
+    "name": "Aquaflex 3mm",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "3 mm dive wetsuit.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/aquaflex-mens-dive-wetsuit-3mm-702037"
+  },
+  {
+    "name": "Aquaflex 5mm",
+    "product_serial": "",
+    "product_type": "Exposure Protection",
+    "description": "5 mm dive wetsuit.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/aquaflex-mens-dive-wetsuit-5mm-702036"
+  },
+  {
+    "name": "Phazer",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Dive fins.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/phazer-dive-fins-700008"
+  },
+  {
+    "name": "Storm",
+    "product_serial": "",
+    "product_type": "Fins",
+    "description": "Dive fins.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/storm-dive-fins-700010"
+  },
+  {
+    "name": "Linea",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/linea-dive-mask-701024"
+  },
+  {
+    "name": "Look",
+    "product_serial": "",
+    "product_type": "Mask",
+    "description": "Dive mask.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/look-dive-mask-701025"
+  },
+  {
+    "name": "Helix",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Dive regulator.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/helix-dive-regulator-706014"
+  },
+  {
+    "name": "Helix Compact",
+    "product_serial": "",
+    "product_type": "Regulator",
+    "description": "Compact dive regulator.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/helix-compact-dive-regulator-706017"
+  },
+  {
+    "name": "Air Dry",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Dry snorkel.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/air-dry-dive-snorkel-701511"
+  },
+  {
+    "name": "Curl",
+    "product_serial": "",
+    "product_type": "Snorkel",
+    "description": "Snorkel.",
+    "brand": "Aqua Lung",
+    "manufacturer": "Aqua Lung",
+    "additional": "https://www.aqualung.com/en/product/curl-snorkeling-snorkel-731509"
+  }
+]
