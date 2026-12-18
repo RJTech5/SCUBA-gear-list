@@ -1,0 +1,24 @@
+{
+    "name": "SEAC Modular Max",
+    "alt_names": [
+        "Modular Max",
+        "BCD MODULAR MAX",
+        "SEAC Modular Max BCD"
+    ],
+    "type": "BCD",
+    "BCD": {
+        "style": "BP/W",
+        "configuration": "Modular technical travel wing",
+        "backplate_options": [
+            "Aluminum",
+            "Stainless Steel"
+        ],
+        "weight_integration": false,
+        "bladder_lift_lbs": 40,
+        "bladder_lift_liters": 18.3
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "The SEAC Modular Max is a lightweight, modular technical travel wing BCD designed for advanced recreational and technical diving. Its Ballistic Nylon outer bladder, welded polyurethane inner bladder, adjustable harness, and interchangeable components support durable, adaptable use. The 40 lb (18.3 L) lift bladder is paired with an optional AISI stainless steel backplate for demanding configurations."
+}
