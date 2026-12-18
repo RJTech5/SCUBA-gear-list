@@ -1,4 +1,1031 @@
 {
+    "name": "SEAC Screen Pro",
+    "alt_names": [
+        "COMPUTER SCREEN PRO"
+    ],
+    "type": "COMPUTER",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Screen Pro scuba computer."
+},
+{
+    "name": "SEAC Screen MC",
+    "alt_names": [
+        "COMPUTER SCREEN MC"
+    ],
+    "type": "COMPUTER",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Screen MC scuba computer."
+},
+{
+    "name": "SEAC Compass for Screen Console",
+    "alt_names": [
+        "COMPASS FOR SCREEN CONSOLE"
+    ],
+    "type": "COMPUTER",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Compass accessory for the SEAC Screen console."
+},
+{
+    "name": "SEAC Computer Tablet",
+    "alt_names": [
+        "COMPUTER TABLET"
+    ],
+    "type": "COMPUTER",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Computer Tablet scuba computer."
+},
+{
+    "name": "SEAC Wireless Transmitter for Computer Tablet",
+    "alt_names": [
+        "TRANSMITTER WIRELESS X COMPUTER TABLET"
+    ],
+    "type": "COMPUTER",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Wireless transmitter accessory for the SEAC Computer Tablet."
+},
+{
+    "name": "SEAC Computer Tablet with Transmitter",
+    "alt_names": [
+        "COMPUTER TABLET+TRANSMITTER"
+    ],
+    "type": "COMPUTER",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Computer Tablet package with transmitter."
+},
+{
+    "name": "SEAC USB Cable for Screen Computer",
+    "alt_names": [
+        "USB CABLE FOR SCREEN COMPUTER"
+    ],
+    "type": "HARDWARE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "USB cable accessory for a SEAC Screen computer."
+},
+{
+    "name": "SEAC Complete Strap for Tablet",
+    "alt_names": [
+        "COMPLETE STRAP TABLET"
+    ],
+    "type": "HARDWARE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Replacement strap accessory for the SEAC Computer Tablet."
+},
+{
+    "name": "SEAC Intro Package",
+    "alt_names": [
+        "INTRO PACKAGE"
+    ],
+    "type": "MISC",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Scuba equipment package listed in the SEAC catalog."
+},
+{
+    "name": "SEAC IT500 Regulator",
+    "alt_names": [
+        "REGULATOR IT500"
+    ],
+    "type": "REGULATOR",
+    "REGULATOR": {
+        "stage": null,
+        "type": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC IT500 scuba regulator."
+},
+{
+    "name": "SEAC IT300 Regulator",
+    "alt_names": [
+        "REGULATOR IT300"
+    ],
+    "type": "REGULATOR",
+    "REGULATOR": {
+        "stage": null,
+        "type": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC IT300 scuba regulator."
+},
+{
+    "name": "SEAC Smart PX 100 Package",
+    "alt_names": [
+        "SMART PX 100 PACKAGE"
+    ],
+    "type": "MISC",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Scuba equipment package listed in the SEAC BCD catalog."
+},
+{
+    "name": "SEAC Modular BCD",
+    "alt_names": [
+        "BCD MODULAR"
+    ],
+    "type": "BCD",
+    "BCD": {
+        "style": "BP/W",
+        "configuration": null,
+        "backplate_options": null,
+        "weight_integration": null,
+        "bladder_lift_lbs": null,
+        "bladder_lift_liters": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Modular backplate-and-wing BCD listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Type BCD",
+    "alt_names": [
+        "BCD TYPE"
+    ],
+    "type": "BCD",
+    "BCD": {
+        "style": "JACKET",
+        "configuration": null,
+        "backplate_options": null,
+        "weight_integration": null,
+        "bladder_lift_lbs": null,
+        "bladder_lift_liters": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Jacket-style BCD listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Smart BCD",
+    "alt_names": [
+        "BCD SMART"
+    ],
+    "type": "BCD",
+    "BCD": {
+        "style": "JACKET",
+        "configuration": null,
+        "backplate_options": null,
+        "weight_integration": null,
+        "bladder_lift_lbs": null,
+        "bladder_lift_liters": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Jacket-style BCD listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Jump 1000 BCD",
+    "alt_names": [
+        "BCD JUMP 1000"
+    ],
+    "type": "BCD",
+    "BCD": {
+        "style": "JACKET",
+        "configuration": null,
+        "backplate_options": null,
+        "weight_integration": null,
+        "bladder_lift_lbs": null,
+        "bladder_lift_liters": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Jacket-style BCD listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Black Aluminum Backplate for Modular",
+    "alt_names": [
+        "ALU BACK PLATE BLACK FOR MODULAR"
+    ],
+    "type": "HARDWARE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Black aluminum backplate component for the SEAC Modular BCD."
+},
+{
+    "name": "SEAC Counter Plate for Modular",
+    "alt_names": [
+        "COUNTER PLATE FOR MODULAR"
+    ],
+    "type": "HARDWARE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Counter plate component for the SEAC Modular BCD."
+},
+{
+    "name": "SEAC I25FX Torch",
+    "alt_names": [
+        "TORCH I25FX"
+    ],
+    "type": "LIGHT",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC I25FX diving torch."
+},
+{
+    "name": "SEAC I50 Torch",
+    "alt_names": [
+        "TORCH I50"
+    ],
+    "type": "LIGHT",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC I50 diving torch."
+},
+{
+    "name": "SEAC I35 Torch",
+    "alt_names": [
+        "TORCH I35"
+    ],
+    "type": "LIGHT",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC I35 diving torch."
+},
+{
+    "name": "SEAC I25 Torch",
+    "alt_names": [
+        "TORCH I25"
+    ],
+    "type": "LIGHT",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC I25 diving torch."
+},
+{
+    "name": "SEAC SZ5000 Torch",
+    "alt_names": [
+        "TORCH SZ5000"
+    ],
+    "type": "LIGHT",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC SZ5000 diving torch."
+},
+{
+    "name": "SEAC R3 Torch",
+    "alt_names": [
+        "TORCH R3"
+    ],
+    "type": "LIGHT",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC R3 diving torch."
+},
+{
+    "name": "SEAC T5 Torch",
+    "alt_names": [
+        "TORCH T5"
+    ],
+    "type": "LIGHT",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC T5 diving torch."
+},
+{
+    "name": "SEAC Torch Holder",
+    "alt_names": [
+        "TORCH HOLDER"
+    ],
+    "type": "HARDWARE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Accessory holder for a SEAC diving torch."
+},
+{
+    "name": "SEAC Warm Dry 4 mm Men's Drysuit",
+    "alt_names": [
+        "DRYSUIT WARM DRY 4 MM MAN"
+    ],
+    "type": "DRYSUIT",
+    "DRYSUIT": {
+        "material": "NEOPRENE"
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "4 mm neoprene drysuit listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Unifleece Drysuit Undersuit",
+    "alt_names": [
+        "DRYSUIT UNDERSUIT UNIFLEECE"
+    ],
+    "type": "MISC",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Insulating undersuit listed in the SEAC diving-suits catalog."
+},
+{
+    "name": "SEAC Rock Grip Gloves",
+    "alt_names": [
+        "GUANTI ROCK GRIP GRIGIO/ROSSO/NERO"
+    ],
+    "type": "GLOVES",
+    "GLOVES": {
+        "thickness_mm": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Rock Grip diving gloves."
+},
+{
+    "name": "SEAC Shield Gloves",
+    "alt_names": [
+        "GUANTI SHIELD NERO/ROSSO/NERO"
+    ],
+    "type": "GLOVES",
+    "GLOVES": {
+        "thickness_mm": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Shield diving gloves."
+},
+{
+    "name": "SEAC Pro HD Boots",
+    "alt_names": [
+        "BOOTS PRO HD"
+    ],
+    "type": "BOOTS",
+    "BOOTS": {
+        "thickness_mm": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Pro HD diving boots."
+},
+{
+    "name": "SEAC Basic HD Boots with Zipper",
+    "alt_names": [
+        "BOOTS BASIC HD W/ZIPPER."
+    ],
+    "type": "BOOTS",
+    "BOOTS": {
+        "thickness_mm": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Basic HD diving boots with zipper."
+},
+{
+    "name": "SEAC Regular Boots",
+    "alt_names": [
+        "BOOTS REGULAR"
+    ],
+    "type": "BOOTS",
+    "BOOTS": {
+        "thickness_mm": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Regular diving boots."
+},
+{
+    "name": "SEAC Tropic Boots",
+    "alt_names": [
+        "BOOTS TROPIC"
+    ],
+    "type": "BOOTS",
+    "BOOTS": {
+        "thickness_mm": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Tropic diving boots."
+},
+{
+    "name": "SEAC Rock Boot",
+    "alt_names": [
+        "BOOTS ROCK BOOT"
+    ],
+    "type": "BOOTS",
+    "BOOTS": {
+        "thickness_mm": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Rock Boot."
+},
+{
+    "name": "SEAC Anatomic HD Boots",
+    "alt_names": [
+        "BOOTS ANATOMIC HD"
+    ],
+    "type": "BOOTS",
+    "BOOTS": {
+        "thickness_mm": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Anatomic HD diving boots."
+},
+{
+    "name": "SEAC Forza One Fins",
+    "alt_names": [
+        "FINS FORZA ONE"
+    ],
+    "type": "FINS",
+    "FINS": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Forza One diving fins."
+},
+{
+    "name": "SEAC Forza Navy Fins",
+    "alt_names": [
+        "FINS FORZA NAVY"
+    ],
+    "type": "FINS",
+    "FINS": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Forza Navy diving fins."
+},
+{
+    "name": "SEAC Style Sling Strap Fins",
+    "alt_names": [
+        "FINS STYLE SLING STRAP"
+    ],
+    "type": "FINS",
+    "FINS": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Style fins with sling strap."
+},
+{
+    "name": "SEAC Style Fins",
+    "alt_names": [
+        "FINS STYLE"
+    ],
+    "type": "FINS",
+    "FINS": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Style diving fins."
+},
+{
+    "name": "SEAC Propulsion Sling Strap Fins",
+    "alt_names": [
+        "FINS PROPULSION SLING STRAP"
+    ],
+    "type": "FINS",
+    "FINS": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Propulsion fins with sling strap."
+},
+{
+    "name": "SEAC Propulsion Fins",
+    "alt_names": [
+        "FINS PROPULSION"
+    ],
+    "type": "FINS",
+    "FINS": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Propulsion diving fins."
+},
+{
+    "name": "SEAC F1 Sling Strap Fins",
+    "alt_names": [
+        "F1 SLING STRAP"
+    ],
+    "type": "FINS",
+    "FINS": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC F1 fins with sling strap."
+},
+{
+    "name": "SEAC F1 Fins",
+    "alt_names": [
+        "F1"
+    ],
+    "type": "FINS",
+    "FINS": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC F1 diving fins."
+},
+{
+    "name": "SEAC Reverse Dry Snorkel",
+    "alt_names": [
+        "TUBA REVERSE DRY"
+    ],
+    "type": "SNORKEL",
+    "SNORKEL": {
+        "style": "DRY"
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Dry snorkel listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Reverse Snorkel",
+    "alt_names": [
+        "TUBA REVERSE"
+    ],
+    "type": "SNORKEL",
+    "SNORKEL": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Reverse snorkel."
+},
+{
+    "name": "SEAC Vortex Dry Snorkel",
+    "alt_names": [
+        "TUBA VORTEX DRY"
+    ],
+    "type": "SNORKEL",
+    "SNORKEL": {
+        "style": "DRY"
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Dry snorkel listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Fast Tech Dry Snorkel",
+    "alt_names": [
+        "TUBA FAST TECH DRY"
+    ],
+    "type": "SNORKEL",
+    "SNORKEL": {
+        "style": "DRY"
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Dry snorkel listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Turtle Snorkel",
+    "alt_names": [
+        "TUBA TURTLE"
+    ],
+    "type": "SNORKEL",
+    "SNORKEL": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Turtle snorkel."
+},
+{
+    "name": "SEAC Turtle Snorkel Assorted Box",
+    "alt_names": [
+        "TUBA TURTLE BOX 24PZ ASSORTITI"
+    ],
+    "type": "SNORKEL",
+    "SNORKEL": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Assorted 24-piece box of SEAC Turtle snorkels."
+},
+{
+    "name": "SEAC Jet Snorkel",
+    "alt_names": [
+        "TUBA JET"
+    ],
+    "type": "SNORKEL",
+    "SNORKEL": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Jet snorkel."
+},
+{
+    "name": "SEAC Reverse Snorkel Clip",
+    "alt_names": [
+        "REVERSE TUBA CLIP"
+    ],
+    "type": "HARDWARE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Clip accessory for a SEAC Reverse snorkel."
+},
+{
+    "name": "SEAC M-30 Antifog Mask Set",
+    "alt_names": [
+        "SET TRIS M-30 ANTIFOG S/BL"
+    ],
+    "type": "MASK",
+    "MASK": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Antifog mask set listed in the SEAC catalog."
+},
+{
+    "name": "SEAC L30 Antifog Mask Set",
+    "alt_names": [
+        "SET TRIS L30 ANTIFOG S/BL"
+    ],
+    "type": "MASK",
+    "MASK": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Antifog mask set listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Leader Navy Antifog Mask",
+    "alt_names": [
+        "LEADER NAVY ANTIFOG"
+    ],
+    "type": "MASK",
+    "MASK": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Antifog diving mask listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Ajna Mask",
+    "alt_names": [
+        "MASCHERA AJNA"
+    ],
+    "type": "MASK",
+    "MASK": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Ajna diving mask."
+},
+{
+    "name": "SEAC Pura Antifog Mask",
+    "alt_names": [
+        "MASK PURA ANTIFOG"
+    ],
+    "type": "MASK",
+    "MASK": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Antifog diving mask listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Pura Mask Set",
+    "alt_names": [
+        "SET BIS PURA"
+    ],
+    "type": "MASK",
+    "MASK": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Pura mask set."
+},
+{
+    "name": "SEAC Purezza Antifog Mask",
+    "alt_names": [
+        "MASK PUREZZA ANTIFOG"
+    ],
+    "type": "MASK",
+    "MASK": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Antifog diving mask listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Purezza Antifog Mask Assorted Box",
+    "alt_names": [
+        "MASK PUREZZA ANTIFOG BOX 16 PCS. ASSORTED"
+    ],
+    "type": "MASK",
+    "MASK": {
+        "style": null
+    },
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Assorted 16-piece box of SEAC Purezza antifog masks."
+},
+{
+    "name": "SEAC Non-Magnetic Titan Black Knife",
+    "alt_names": [
+        "NON-MAGNETIC KNIFE TITAN BLACK"
+    ],
+    "type": "KNIFE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Non-magnetic black Titan diving knife."
+},
+{
+    "name": "SEAC Rapid Knife",
+    "alt_names": [
+        "KNIFE RAPID"
+    ],
+    "type": "KNIFE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Rapid diving knife."
+},
+{
+    "name": "SEAC Rapid Daga Knife",
+    "alt_names": [
+        "KNIFE RAPID DAGA"
+    ],
+    "type": "KNIFE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Rapid Daga diving knife."
+},
+{
+    "name": "SEAC Sharp Knife",
+    "alt_names": [
+        "KNIFE SHARP"
+    ],
+    "type": "KNIFE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Sharp diving knife."
+},
+{
+    "name": "SEAC K-Jack Knife",
+    "alt_names": [
+        "KNIFE K-JACK"
+    ],
+    "type": "KNIFE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC K-Jack diving knife."
+},
+{
+    "name": "SEAC Hammer Knife",
+    "alt_names": [
+        "KNIFE HAMMER"
+    ],
+    "type": "KNIFE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Hammer diving knife."
+},
+{
+    "name": "SEAC Samurai Knife",
+    "alt_names": [
+        "KNIFE SAMURAI"
+    ],
+    "type": "KNIFE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Samurai diving knife."
+},
+{
+    "name": "SEAC Devil HD Knife",
+    "alt_names": [
+        "KNIFE DEVIL HD"
+    ],
+    "type": "KNIFE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Devil HD diving knife."
+},
+{
+    "name": "SEAC Equipage 1000 Bag",
+    "alt_names": [
+        "BAG EQUIPAGE 1000"
+    ],
+    "type": "MISC",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Equipage 1000 dive bag."
+},
+{
+    "name": "SEAC Replaceable Wheel Bag",
+    "alt_names": [
+        "BAG REPLACEABLE WHEEL"
+    ],
+    "type": "MISC",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC dive bag with replaceable wheel."
+},
+{
+    "name": "SEAC Equipage Dry Bag",
+    "alt_names": [
+        "BAG EQUIPAGE DRY"
+    ],
+    "type": "MISC",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Equipage Dry dive bag."
+},
+{
+    "name": "SEAC Bro Dry Bag",
+    "alt_names": [
+        "BAG BRO DRY"
+    ],
+    "type": "MISC",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Bro Dry dive bag."
+},
+{
+    "name": "SEAC Kuf Bag",
+    "alt_names": [
+        "BAG KUF"
+    ],
+    "type": "MISC",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC Kuf dive bag."
+},
+{
+    "name": "SEAC Caccia Vest",
+    "alt_names": [
+        "VEST CACCIA"
+    ],
+    "type": "MISC",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Vest listed in the SEAC buoys and accessories catalog."
+},
+{
+    "name": "SEAC Marker Buoy 0950021",
+    "alt_names": [
+        "MARKER BUOY"
+    ],
+    "type": "SURFACE_MARKER_BUOY",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC surface marker buoy."
+},
+{
+    "name": "SEAC Marker Buoy 0950008",
+    "alt_names": [
+        "MARKER BUOY"
+    ],
+    "type": "SURFACE_MARKER_BUOY",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "SEAC surface marker buoy."
+},
+{
+    "name": "SEAC Torpedo Buoy New Yellow",
+    "alt_names": [
+        "TORPEDO BUOY NEW YELLOW"
+    ],
+    "type": "SURFACE_MARKER_BUOY",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Yellow torpedo-style buoy listed in the SEAC catalog."
+},
+{
+    "name": "SEAC Inox Belt",
+    "alt_names": [
+        "BELT INOX"
+    ],
+    "type": "WEIGHT_SYSTEM",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Stainless steel belt listed in the SEAC buoy and accessories catalog."
+},
+{
+    "name": "SEAC Nylon Weight Belt with Black Buckle",
+    "alt_names": [
+        "WEIGHT FABRIC BELT NYLON BLACK BUCKLE"
+    ],
+    "type": "WEIGHT_SYSTEM",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Nylon scuba weight belt with black buckle."
+},
+{
+    "name": "SEAC 25 m Line for Buoy",
+    "alt_names": [
+        "LINE MT.25 FOR BUOY"
+    ],
+    "type": "HARDWARE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "25 m line accessory for a SEAC buoy."
+},
+{
+    "name": "SEAC Nylon Buckle for Rubber Belt",
+    "alt_names": [
+        "BUCKLE NYLON FOR RUBBER BELT"
+    ],
+    "type": "HARDWARE",
+    "brand": "SEAC",
+    "brand_slug": "seac",
+    "manufacturer": "SEAC",
+    "description": "Nylon replacement buckle for a rubber belt."
+},
+{
     "name": "SEAC Modular Max",
     "alt_names": [
         "Modular Max",
@@ -21,4 +1048,4 @@
     "brand_slug": "seac",
     "manufacturer": "SEAC",
     "description": "The SEAC Modular Max is a lightweight, modular technical travel wing BCD designed for advanced recreational and technical diving. Its Ballistic Nylon outer bladder, welded polyurethane inner bladder, adjustable harness, and interchangeable components support durable, adaptable use. The 40 lb (18.3 L) lift bladder is paired with an optional AISI stainless steel backplate for demanding configurations."
-}
+},

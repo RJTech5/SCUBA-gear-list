@@ -1,0 +1,96 @@
+[
+    {
+        "type": "BCD",
+        "BCD": {
+            "style": "[BP/W, JACKET, HYBRID]",
+            "configuration": "Short Description",
+            "backplate_options": ["Aluminum", "Stainless Steel"],
+            "weight_integration": false,
+            "bladder_lift_lbs": 40,
+            "bladder_lift_liters": 18.3
+        }
+    },
+    {
+        "type": "REGULATOR",
+        "REGULATOR": {
+            "stage": "[FIRST, SECOND, KIT]",
+            "type": "[DIN, YOKE]"
+        }
+    },
+    {
+        "type": "WETSUIT",
+        "WETSUIT": {
+            "thickness_mm": 7,
+            "style": "[FULL, SHORTY, FARMER]"
+        }
+    },
+    {
+        "type": "DRYSUIT",
+        "DRYSUIT": {
+            "material": "[NEOPRENE, TRILAMINATE, LAMINATE]"
+        }
+    },
+    {
+        "type": "FINS",
+        "FINS": {
+            "style": "[FULL_FOOT, OPEN_HEEL]"
+        }
+    },
+    {
+        "type": "MASK",
+        "MASK": {
+            "style": "[SINGLE_LENS, DOUBLE_LENS]"
+        }
+    },
+    {
+        "type": "SNORKEL",
+        "SNORKEL": {
+            "style": "[CLASSIC, DRY, SEMI_DRY]"
+        }
+    }, 
+    {
+        "type": "GLOVES",
+        "GLOVES": {
+            "thickness_mm": 5
+        }
+    },
+    {
+        "type": "HOOD",
+        "HOOD": {
+            "thickness_mm": 5
+        }
+    },
+    {
+        "type": "BOOTS",
+        "BOOTS": {
+            "thickness_mm": 5
+        }
+    },
+    {
+        "type": "WEIGHT_SYSTEM"
+    },
+    {
+        "type": "KNIFE"
+    },
+    {
+        "type": "HARDWARE"
+    },
+    {
+        "type": "LIGHT"
+    },
+    {
+        "type": "COMPUTER"
+    },
+    {
+        "type": "SURFACE_MARKER_BUOY"
+    },
+    {
+        "type": "REEL"
+    },
+    {
+        "type": "MISC"
+    }
+
+
+
+]
